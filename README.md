@@ -1,28 +1,29 @@
-# MTLA Program Development Toolkit
+# Инструментарий разработки программ MTLA
 
-Toolkit for drafting Montelibero Association (MTLA) programs in a clear, reusable repository format.
+Набор материалов для подготовки программ Ассоциации Монтелиберо (MTLA) в ясном, переиспользуемом и удобном для навигации формате репозитория.
 
-This repository is designed as a one-link entry point: open the README, understand the package, and jump to the exact document you need.
+Этот репозиторий задуман как **единая точка входа по одной ссылке**: открываешь `README`, быстро понимаешь состав пакета и переходишь к нужному документу.
 
-## Contents
+## Содержание
 
-- [Quickstart](docs/Quickstart.ru.md) — short step-by-step guide for coordinators
-- [Program Template](docs/ProgramTemplate.ru.md) — main template with guiding questions
-- [Filled Example](docs/ProgramTemplateExample.Meetups.ru.md) — example based on the Meetups program
-- [Structure Analysis](docs/ProgramStructureAnalysis.ru.md) — comparative analysis of existing MTLA program structures and extracted patterns
+- [Быстрый старт](docs/Quickstart.ru.md) — короткая пошаговая инструкция для координаторов
+- [Шаблон программы](docs/ProgramTemplate.ru.md) — основной шаблон с направляющими вопросами
+- [Заполненный пример](docs/ProgramTemplateExample.Meetups.ru.md) — пример на основе программы митапов
+- [Анализ структуры](docs/ProgramStructureAnalysis.ru.md) — сравнительный разбор существующих структур программ MTLA и извлечённых паттернов
 
-## Recommended workflow
+## Рекомендуемый порядок работы
 
-1. Start with [Quickstart](docs/Quickstart.ru.md)
-2. Draft your program using [Program Template](docs/ProgramTemplate.ru.md)
-3. Compare against [Filled Example](docs/ProgramTemplateExample.Meetups.ru.md)
-4. Use [Structure Analysis](docs/ProgramStructureAnalysis.ru.md) when you need rationale and deeper context
+1. Начать с [Быстрого старта](docs/Quickstart.ru.md)
+2. Подготовить черновик по [Шаблону программы](docs/ProgramTemplate.ru.md)
+3. Свериться с [Заполненным примером](docs/ProgramTemplateExample.Meetups.ru.md)
+4. При необходимости углубиться в основания и логику через [Анализ структуры](docs/ProgramStructureAnalysis.ru.md)
 
-## Repository structure
+## Структура репозитория
 
 ```text
 .
 ├── README.md
+├── LICENSE
 └── docs/
     ├── Quickstart.ru.md
     ├── ProgramTemplate.ru.md
@@ -30,10 +31,22 @@ This repository is designed as a one-link entry point: open the README, understa
     └── ProgramStructureAnalysis.ru.md
 ```
 
-## Origin
+## Происхождение материалов
 
-Materials prepared by Alter Victor on 2026-02-14 for Victor Korb, based on analysis of existing and historical MTLA program documents.
+Материалы подготовлены Альтер-Виктором 2026-02-14 для Виктора Корба на основе анализа действующих и исторических программных документов MTLA.
 
-## Language
+## Язык
 
-The current materials are in Russian, because the target working context is Russian-speaking.
+Основные материалы сейчас опубликованы на русском языке, поскольку рабочий контекст их использования — русскоязычный.
+
+## Лицензия
+
+Материалы распространяются по лицензии [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE).
+
+Это означает, что материалы можно свободно:
+- использовать;
+- копировать и распространять;
+- перерабатывать и адаптировать;
+- использовать в публичной и коммерческой деятельности,
+
+при минимальном условии: **сохранять указание автора/источника**.
